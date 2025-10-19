@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chúc mừng 20/10 💕</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #ffe6ec, #ffd1dc, #fff0f5);
+      animation: bgShift 10s ease-in-out infinite alternate;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    @keyframes bgShift {
+      0% { background: linear-gradient(135deg, #ffe6ec, #ffd1dc, #fff0f5); }
+      100% { background: linear-gradient(135deg, #fff0f5, #ffe6ec, #ffd1dc); }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 25px;
+      padding: 40px 50px;
+      width: 550px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      animation: fadeIn 2s ease;
+      margin: 20px 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    h1 {
+      color: #e91e63;
+      font-size: 28px;
+      margin-bottom: 20px;
+      opacity: 0;
+      animation: fadeText 2s ease forwards;
+      animation-delay: 0.5s;
+    }
+
+    @keyframes fadeText {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    p {
+      color: #333;
+      font-size: 17px;
+      line-height: 1.8;
+      opacity: 0;
+      animation: slideUp 2s ease forwards;
+    }
+
+    p:nth-of-type(1) { animation-delay: 1s; }
+    p:nth-of-type(2) { animation-delay: 2.2s; }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Trái tim bay */
+    .heart {
+      position: absolute;
+      color: #ff4d6d;
+      opacity: 0.8;
+      animation: floatUp linear infinite;
+      z-index: 1;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-100vh) scale(0.5); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Thiệp gửi các bạn nữ -->
+  <div class="card">
+    <h1><i class="fa-solid fa-heart"></i> Gửi các bạn nữ xinh đẹp 💖 <i class="fa-solid fa-heart"></i></h1>
+    <p>
+      Nhân ngày Phụ nữ Việt Nam 20/10, xin gửi tới các bạn nữ lời chúc ngọt ngào nhất.  
+      Chúc các bạn luôn xinh tươi như hoa hồng buổi sớm, rạng rỡ như ánh nắng đầu ngày 🌸.  
+      Mỗi nụ cười của bạn chính là một bông hoa khiến thế giới này thêm rực rỡ!
+    </p>
+    <p>
+      Hãy luôn tự tin, yêu đời và sống thật hạnh phúc nhé!  
+      💌 Kí tên —  ❤️❤️❤️ Các bạn nam 12A5 💕
+    </p>
+  </div>
+<!-- Hiệu ứng tim bay -->
+<script>
+    const colors = ['#ff4d6d', '#ff85a1', '#ff99c8', '#ff5c8a', '#ff2e63', '#ffb6c1'];
+    setInterval(() => {
+      const heart = document.createElement("i");
+      heart.classList.add("fa-solid", "fa-heart", "heart");
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      heart.style.fontSize = Math.random() * 25 + 10 + "px";
+      heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+      heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }, 200);
+  </script>
+ <!-- Nhạc nền: Thằng điên - JustaTee x Phương Ly -->
+  <audio autoplay loop controls>
+    <source src="Thằng điên.mp3" type="audio/mpeg">
+    <source src="Thằng điên.ogg" type="audio/ogg"> 
+  </audio>
+</body>
+</html>
